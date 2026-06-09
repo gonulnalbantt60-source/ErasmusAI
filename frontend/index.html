@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ErasmusAI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-wrapper">
+        <div class="chat-container">
+            <div class="header">
+                <div>
+                    <h1>ErasmusAI</h1>
+                    <p class="subtitle">AI-Powered Erasmus Student Assistant</p>
+                </div>
+
+                <div class="status-badge" id="agentBadge">
+                    <span></span>
+                    Mini-RAG Agent
+                </div>
+            </div>
+            
+            <div class="profile-panel">
+                <div>
+                   <strong>Student Profile</strong>
+                    <p>Personalized from chat</p> 
+                </div>
+                <div class="profile-items">
+                    <span>🌍 Country: <b id="profileCountry">Unknown</b></span>
+                     <span>🏙️ City: <b id="profileCity">Unknown</b></span>
+                     <span>⏳ Duration: <b id="profileDuration">Unknown</b></span>
+                </div>
+            </div>
+
+            <div id="chatBox" class="chat-box">
+                <div class="message-row bot-row">
+                    <div class="avatar">🤖</div>
+                    <div class="bot-message">
+                        Hello! I am ErasmusAI. Ask me anything about Erasmus documents, courses, accommodation or mobility procedures.
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-cards">
+                <button onclick="askSuggestedQuestion('What Erasmus documents do I need?')">
+                    <span>📄</span>
+                    <strong>Documents</strong>
+                    <small>Required Erasmus papers</small>
+                </button>
+
+                <button onclick="askSuggestedQuestion('Explain the Erasmus Grant Agreement.')">
+                    <span>💰</span>
+                    <strong>Grants</strong>
+                    <small>Financial support</small>
+                </button>
+
+                <button onclick="askSuggestedQuestion('What accommodation options do Erasmus students have?')">
+                    <span>🏠</span>
+                    <strong>Accommodation</strong>
+                    <small>Housing guidance</small>
+                </button>
+
+                <button onclick="askSuggestedQuestion('What should I do during an emergency?')">
+                    <span>🆘</span>
+                    <strong>Emergency</strong>
+                    <small>Safety steps</small>
+                </button>
+            </div>
+
+            <div class="input-area">
+                <input type="text" id="userInput" placeholder="Ask your Erasmus question...">
+                <button onclick="sendMessage()">Send</button>
+            </div>
+
+            <p class="footer-note">Powered by Gemini API • Mini-RAG • Student Profile Memory</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
